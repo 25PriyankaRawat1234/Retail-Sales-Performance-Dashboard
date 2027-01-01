@@ -177,7 +177,7 @@ The dataset contains **10,000 sales transactions** covering the period from **20
 ## Dashboard Preview
 
 
-![image alt](https://github.com/AnkitRauthan1441/Sales-Performance-Analytics-Dashboard/blob/f0768688a64e3e74a9e05830641c8d357641303f/DashBoard-Overveiw.png)
+![image alt](https://github.com/25PriyankaRawat1234/Retail-Sales-Performance-Dashboard/blob/main/Dashboard%20Overview.png)
 
 ---
 
