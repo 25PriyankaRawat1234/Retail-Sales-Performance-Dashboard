@@ -166,11 +166,8 @@ The dataset contains **10,000 sales transactions** covering the period from **20
 
 * Region
 * Category
-* Product Type
 * Customer Segment
 * Year
-* Quarter
-* Month
 
 ---
 
