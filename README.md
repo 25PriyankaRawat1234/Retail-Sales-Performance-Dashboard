@@ -256,12 +256,12 @@ Potential improvements for future versions include:
 
 ## Author and Contact
 
-**Ankit Rauthan**
+**Priyanka Rawat**
 
 Aspiring Data Analyst | SQL | Excel | Power BI | Python
 
 **LinkedIn:**  
-[https://www.linkedin.com/in/ankit-rauthan-1815a541/](https://www.linkedin.com/in/ankit-rauthan-1815a5415/)
+[https://www.linkedin.com/in/priyanka-rawat-9121073a4/](https://www.linkedin.com/in/priyanka-rawat-9121073a4/)
 
 **GitHub:**  
 https://github.com/AnkitRauthan1441
