@@ -1,5 +1,5 @@
 # 📊 Retail Sales Performance Analytics & Insights Dashboard
-![image alt]https://github.com/25PriyankaRawat1234/Retail-Sales-Performance-Dashboard/blob/main/Project.png
+![image alt](https://github.com/25PriyankaRawat1234/Retail-Sales-Performance-Dashboard/blob/main/Project.png)
 ## Table of Contents
 
 * [Brief One-Line Summary](#brief-one-line-summary)
