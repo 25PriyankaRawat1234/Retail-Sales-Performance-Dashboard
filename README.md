@@ -264,7 +264,7 @@ Aspiring Data Analyst | SQL | Excel | Power BI | Python
 [https://www.linkedin.com/in/priyanka-rawat-9121073a4/](https://www.linkedin.com/in/priyanka-rawat-9121073a4/)
 
 **GitHub:**  
-https://github.com/AnkitRauthan1441
+https://github.com/25PriyankaRawat1234
 
 ---
 
