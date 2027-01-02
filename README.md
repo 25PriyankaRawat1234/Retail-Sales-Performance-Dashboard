@@ -136,12 +136,11 @@ The dataset contains **10,000 sales transactions** covering the period from **20
 
 * KPI Cards
 * Interactive Slicers
-* Timeline Filters
 * Monthly Sales Trend
-* Category-wise Sales Analysis
+* Sales Channel Analysis
 * Region-wise Sales Analysis
 * Top 10 Product Analysis
-* Sales vs Profit Comparison
+* Customer segment Sales Analysis
 * Business Questions & Insights Section
 
 ---
@@ -153,8 +152,6 @@ The dataset contains **10,000 sales transactions** covering the period from **20
 ### Analysis Views
 
 * Monthly Sales Trend
-* Sales by Category
-* Region-wise Sales
 * Top 10 Products by Sales and Profit
 * Customer Segment Analysis
 * Salesperson Performance
