@@ -36,7 +36,7 @@ The objective is to move from raw transactional data to clear business questions
 
 ## Problem Statement
 
-![image alt](https://github.com/AnkitRauthan1441/Sales-Performance-Analytics-Dashboard/blob/d14c9ef39f7a960528f30e6f089b3be16dba61e5/Business%20Analytics%20Questions.png)
+![image alt](https://github.com/25PriyankaRawat1234/Retail-Sales-Performance-Dashboard/blob/main/Retail%20Sales%20Dashboard%20Problem%20Statement.png)
 
 ---
 
