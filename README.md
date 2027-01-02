@@ -205,7 +205,7 @@ The dashboard was designed around practical business questions rather than only 
 
 2. Open the Excel workbook:
 
-   `Sales_Performance_Dashboard.xlsx`
+   `Retail_Sales_Performance_Dashboard.xlsx`
 
 3. Navigate to the `Sales_Data` sheet to explore the raw transaction data.
 
